@@ -1,30 +1,33 @@
-# Simple Flask Repository
+# svdhjasvjha Demo
 
-This repository contains a minimal Flask application demonstrating how to serve a static frontend and expose a backend route that uses the provided Python snippet.
+A minimal Flask application that demonstrates the provided `process_svdhjasvjha` function, which simply reverses the string **"svdhjasvjha"**.
 
 ## Files
 
-- **index.html** – A basic HTML page displayed at the root URL (`/`).
-- **app.py** – The Flask backend. It prints the string `hgfghh` to the console when the server starts (the original snippet) and provides two routes:
-  - `/` – Serves `index.html`.
-  - `/message` – Returns the string `hgfghh` as a plain‑text response.
-- **requirements.txt** – Lists required Python packages (Flask).
+- **index.html** – A tiny frontend that loads on page start, calls the backend API, and displays the reversed string.
+- **app.py** – Flask backend containing the original code snippet, an endpoint serving the HTML file, and an API endpoint (`/api/reverse`) that returns the reversed string as JSON.
+- **requirements.txt** – Lists the required Python package (`Flask`).
 - **README.md** – This documentation.
 
-## Extra Description
+## How it works
 
-The extra description supplied was the string `hgfghh`. It is used both in the printed console output and as the response from the `/message` endpoint.
+1. When you run `app.py`, Flask serves `index.html` at the root URL (`/`).
+2. The browser script fetches `/api/reverse`.
+3. The `/api/reverse` route calls `process_svdhjasvjha()`, which reverses the hard‑coded string and returns it.
+4. The frontend displays the result.
 
-## How to Run
+## Running the project
 
-1. Install dependencies:
 ```bash
+# Install dependencies
 pip install -r requirements.txt
-```
-2. Start the Flask server:
-```bash
+
+# Start the server
 python app.py
 ```
-3. Open your browser and navigate to:
-   - `http://127.0.0.1:5000/` to see the static HTML page.
-   - `http://127.0.0.1:5000/message` to see the snippet output (`hgfghh`).
+
+Visit `http://127.0.0.1:5000/` in your browser to see the demo.
+
+## Extra description
+
+The term **svdhjasvjha** is the literal string used in the example function. The application showcases how to integrate a simple Python operation into a web service with Flask.

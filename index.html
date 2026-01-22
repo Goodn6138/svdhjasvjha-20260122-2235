@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Simple Flask Frontend</title>
+    <meta charset="UTF-8">
+    <title>svdhjasvjha Demo</title>
+    <script>
+    async function getReversed() {
+        const resp = await fetch('/api/reverse');
+        const data = await resp.json();
+        document.getElementById('result').textContent = data.result;
+    }
+    window.onload = getReversed;
+    </script>
 </head>
 <body>
-  <h1>Welcome to the Flask app</h1>
-  <p>This page is served by Flask.</p>
+    <h1>svdhjasvjha Demo</h1>
+    <p>Reversed string: <span id="result"></span></p>
 </body>
 </html>
